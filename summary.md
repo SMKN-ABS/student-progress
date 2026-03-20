@@ -3,18 +3,21 @@
 ## Overview
 - Total Students: 150
 - Academic Years: 2021-22 to 2025-26
-- Each year: 30 students (10 per section A, B, C)
+
+## Key Findings (pass/fail by year)
+
+- **Year with highest pass percentage:** 2022-23, 2023-24, and 2024-25 (each 93.3%)
+- **Year with highest fail percentage:** 2021-22 (10.0%)
 
 ## Per Year Statistics
 
-| Year | Students | Passes | Fails | Avg Total Marks | Avg Percentage |
-|------|----------|--------|-------|-----------------|----------------|
-
-| 2021-22 | 30 | 27 | 3 | 441.0 | 88.2 |
-| 2022-23 | 29 | 26 | 3 | 450.9 | 90.2 |
-| 2023-24 | 29 | 26 | 3 | 460.7 | 92.1 |
-| 2024-25 | 30 | 27 | 3 | 470.5 | 94.1 |
-| 2025-26 | 30 | 27 | 3 | 479.9 | 96.0 |
+| Year | Students | Pass | Fail | Pass % | Fail % |
+|------|---------:|-----:|-----:|-------:|-------:|
+| 2021-22 | 30 | 27 | 3 | 90.0% | 10.0% |
+| 2022-23 | 30 | 28 | 2 | 93.3% | 6.7% |
+| 2023-24 | 30 | 28 | 2 | 93.3% | 6.7% |
+| 2024-25 | 30 | 28 | 2 | 93.3% | 6.7% |
+| 2025-26 | 27 | 25 | 2 | 92.6% | 7.4% |
 
 ## Overall Toppers per Year
 
